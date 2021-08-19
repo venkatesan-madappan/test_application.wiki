@@ -13,7 +13,7 @@ Welcome to the test_application wiki!
 # Generic Test FrameWork
 ## Precondition
 
-    NRF5340 board has to be flashed with the UART Application. (\examples\peripheral\uart)
+    NRF5340 board has to be flashed with the UART Application. (Details given in "Test Application")
     
 ## How to Run the test
 
